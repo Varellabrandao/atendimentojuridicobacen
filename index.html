@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Atendimento Jurídico Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:linear-gradient(135deg,#0c1b36,#1d3c72);
+color:white;
+text-align:center;
+}
+
+header{
+padding:40px 20px;
+}
+
+h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.subtitle{
+font-size:18px;
+opacity:0.9;
+}
+
+.container{
+background:white;
+color:#333;
+max-width:600px;
+margin:40px auto;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+input{
+width:90%;
+padding:14px;
+margin:10px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+.buttons{
+margin-top:20px;
+}
+
+button{
+padding:16px 30px;
+margin:10px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.meet{
+background:#1b2a4e;
+color:white;
+}
+
+.whatsapp{
+background:#25D366;
+color:white;
+}
+
+footer{
+margin-top:30px;
+padding:20px;
+font-size:14px;
+opacity:0.8;
+}
+</style>
+
+<script>
+function abrirMeet(){
+window.open("https://meet.google.com/utx-nofu-ngm","_blank")
+}
+
+function abrirWhats(){
+window.open("https://wa.me/5561920043970","_blank")
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>⚖️ Atendimento Jurídico Online</h1>
+<p class="subtitle">Gustavo Varella Brandão</p>
+</header>
+
+<div class="container">
+
+<h2>Iniciar Atendimento</h2>
+<p>Preencha seus dados para iniciar a reunião.</p>
+
+<input type="text" placeholder="Nome completo">
+<input type="email" placeholder="Email">
+<input type="text" placeholder="Telefone">
+
+<div class="buttons">
+<button class="meet" onclick="abrirMeet()">🎥 Entrar na Reunião</button>
+<button class="whatsapp" onclick="abrirWhats()">📱 Falar no WhatsApp</button>
+</div>
+
+</div>
+
+<footer>
+© Atendimento Jurídico Online<br>
+Contato: 61 92004-3970
+</footer>
+
+</body>
+</html>
